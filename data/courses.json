@@ -1,0 +1,122 @@
+[
+  {
+    "id": "py101",
+    "name": "Python Fundamentals",
+    "skills_taught": ["python_basics"],
+    "prerequisites": [],
+    "level": "beginner",
+    "description": "Variables, control flow, functions, data structures in Python."
+  },
+  {
+    "id": "py201",
+    "name": "Intermediate Python & OOP",
+    "skills_taught": ["python_oop"],
+    "prerequisites": ["py101"],
+    "level": "intermediate",
+    "description": "Classes, inheritance, error handling, file I/O, modules."
+  },
+  {
+    "id": "git101",
+    "name": "Git & Version Control",
+    "skills_taught": ["git"],
+    "prerequisites": [],
+    "level": "beginner",
+    "description": "Git basics, branching, GitHub workflows, pull requests."
+  },
+  {
+    "id": "sql101",
+    "name": "SQL Fundamentals",
+    "skills_taught": ["sql_basics"],
+    "prerequisites": [],
+    "level": "beginner",
+    "description": "SELECT, JOIN, GROUP BY, schema design basics."
+  },
+  {
+    "id": "sql201",
+    "name": "Relational Database Design",
+    "skills_taught": ["db_design"],
+    "prerequisites": ["sql101"],
+    "level": "intermediate",
+    "description": "Normalization, indexing, transactions, MySQL/Postgres specifics."
+  },
+  {
+    "id": "web101",
+    "name": "HTML, CSS & JavaScript Basics",
+    "skills_taught": ["frontend_basics"],
+    "prerequisites": [],
+    "level": "beginner",
+    "description": "Semantic HTML, CSS layout, JS DOM manipulation."
+  },
+  {
+    "id": "js201",
+    "name": "Modern JavaScript (ES6+)",
+    "skills_taught": ["js_advanced"],
+    "prerequisites": ["web101"],
+    "level": "intermediate",
+    "description": "Closures, async/await, fetch API, modules."
+  },
+  {
+    "id": "react101",
+    "name": "React Fundamentals",
+    "skills_taught": ["react"],
+    "prerequisites": ["js201"],
+    "level": "intermediate",
+    "description": "Components, props, state, hooks, routing."
+  },
+  {
+    "id": "django101",
+    "name": "Django Fundamentals",
+    "skills_taught": ["django_basics"],
+    "prerequisites": ["py201", "sql101"],
+    "level": "intermediate",
+    "description": "Models, views, templates, URL routing, Django ORM basics."
+  },
+  {
+    "id": "drf201",
+    "name": "Django REST Framework",
+    "skills_taught": ["rest_api"],
+    "prerequisites": ["django101"],
+    "level": "advanced",
+    "description": "Serializers, viewsets, authentication, building production APIs."
+  },
+  {
+    "id": "deploy301",
+    "name": "Deployment & DevOps Basics",
+    "skills_taught": ["deployment"],
+    "prerequisites": ["drf201"],
+    "level": "advanced",
+    "description": "Docker basics, CI/CD, deploying to a cloud VM or PaaS."
+  },
+  {
+    "id": "dsa201",
+    "name": "Data Structures & Algorithms",
+    "skills_taught": ["dsa"],
+    "prerequisites": ["py201"],
+    "level": "intermediate",
+    "description": "Arrays, linked lists, trees, complexity analysis, common patterns."
+  },
+  {
+    "id": "ml101",
+    "name": "Machine Learning Foundations",
+    "skills_taught": ["ml_basics"],
+    "prerequisites": ["py201", "sql101"],
+    "level": "advanced",
+    "description": "Supervised learning, model evaluation, scikit-learn workflows."
+  },
+  {
+    "id": "llm201",
+    "name": "Building with LLM APIs",
+    "skills_taught": ["llm_agents"],
+    "prerequisites": ["py201"],
+    "level": "intermediate",
+    "description": "Prompting, tool use, RAG basics, building simple agents."
+  },
+  {
+    "id": "fullstack401",
+    "name": "Capstone: Full-Stack Project",
+    "skills_taught": ["fullstack_project"],
+    "prerequisites": ["react101", "drf201"],
+    "level": "advanced",
+    "description": "Build and deploy a complete full-stack app end to end."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "student_1",
+    "name": "Ananya",
+    "background": "Final-year CS student, comfortable with basic Python syntax from coursework.",
+    "known_skills": ["python_basics"],
+    "goal": "Become job-ready as a Python backend developer using Django."
+  },
+  {
+    "id": "student_2",
+    "name": "Rahul",
+    "background": "Self-taught frontend developer, has built a few React projects.",
+    "known_skills": ["frontend_basics", "js_advanced", "react"],
+    "goal": "Learn backend development to become a full-stack developer."
+  },
+  {
+    "id": "student_3",
+    "name": "Sneha",
+    "background": "Complete beginner, no programming experience, from a non-CS background.",
+    "known_skills": [],
+    "goal": "Get strong enough in Python and SQL to apply for entry-level dev roles."
+  },
+  {
+    "id": "student_4",
+    "name": "Kunal",
+    "background": "ECE graduate with Python basics and some DSA practice from placement prep.",
+    "known_skills": ["python_basics", "dsa"],
+    "goal": "Build and ship a working AI agent using an LLM API."
+  }
+]

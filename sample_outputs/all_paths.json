@@ -1,0 +1,172 @@
+[
+  {
+    "student": "Ananya",
+    "target_skills": [
+      "python_oop",
+      "django_basics",
+      "rest_api",
+      "deployment"
+    ],
+    "path": [
+      {
+        "step": 1,
+        "course_id": "py201",
+        "course_name": "Intermediate Python & OOP",
+        "level": "intermediate",
+        "reason": "This course is a great fit for you as it builds upon your existing basic Python syntax knowledge, covering essential concepts like object-oriented programming, error handling, and file I/O that are crucial for backend development with Django. It will help solidify your foundation in Python before diving into Django-specific topics."
+      },
+      {
+        "step": 2,
+        "course_id": "sql101",
+        "course_name": "SQL Fundamentals",
+        "level": "beginner",
+        "reason": "As a future Django developer, understanding SQL fundamentals is vital since Django interacts with databases extensively, and this course will introduce you to the basics of schema design, querying, and data manipulation, making you more familiar with the data storage and retrieval aspects of backend development."
+      },
+      {
+        "step": 3,
+        "course_id": "django101",
+        "course_name": "Django Fundamentals",
+        "level": "intermediate",
+        "reason": "This course directly aligns with your goal of becoming a Django backend developer, as it covers the core components of Django, including models, views, templates, and URL routing, providing a comprehensive introduction to building web applications with Django."
+      },
+      {
+        "step": 4,
+        "course_id": "drf201",
+        "course_name": "Django REST Framework",
+        "level": "advanced",
+        "reason": "After gaining a solid foundation in Django, this course will help you specialize in building RESTful APIs, which are a crucial part of many backend services, teaching you how to work with serializers, viewsets, and authentication in the context of Django REST Framework."
+      },
+      {
+        "step": 5,
+        "course_id": "deploy301",
+        "course_name": "Deployment & DevOps Basics",
+        "level": "advanced",
+        "reason": "Once you have developed your backend application, this course will guide you through the process of deploying it, covering Docker, continuous integration and deployment, and cloud deployment, which are essential skills for making your application available to users and ensuring its maintainability and scalability in a production environment."
+      }
+    ]
+  },
+  {
+    "student": "Rahul",
+    "target_skills": [
+      "python_basics",
+      "django_basics",
+      "sql_basics",
+      "rest_api"
+    ],
+    "path": [
+      {
+        "step": 1,
+        "course_id": "py101",
+        "course_name": "Python Fundamentals",
+        "level": "beginner",
+        "reason": "As a self-taught frontend developer, learning Python fundamentals will provide a solid foundation for transitioning into backend development and eventually becoming a full-stack developer, by introducing variables, control flow, functions, and data structures in Python. This course will help bridge the gap between frontend and backend development."
+      },
+      {
+        "step": 2,
+        "course_id": "py201",
+        "course_name": "Intermediate Python & OOP",
+        "level": "intermediate",
+        "reason": "Building on the foundational knowledge gained in Python Fundamentals, Intermediate Python & OOP will help the student delve deeper into object-oriented programming concepts, such as classes and inheritance, which are crucial for backend development with frameworks like Django."
+      },
+      {
+        "step": 3,
+        "course_id": "sql101",
+        "course_name": "SQL Fundamentals",
+        "level": "beginner",
+        "reason": "Understanding SQL Fundamentals is essential for any backend developer, and for this student, it will provide the necessary skills to manage and interact with databases, a critical component of full-stack development, by covering SELECT, JOIN, GROUP BY, and schema design basics."
+      },
+      {
+        "step": 4,
+        "course_id": "django101",
+        "course_name": "Django Fundamentals",
+        "level": "intermediate",
+        "reason": "With a solid grasp of Python and SQL, Django Fundamentals will introduce the student to a high-level Python web framework, allowing them to build web applications and understand how to integrate frontend and backend components using Django's models, views, templates, and URL routing."
+      },
+      {
+        "step": 5,
+        "course_id": "drf201",
+        "course_name": "Django REST Framework",
+        "level": "advanced",
+        "reason": "As the final step in becoming a full-stack developer, Django REST Framework will teach the student how to build robust, production-ready APIs, leveraging serializers, viewsets, authentication, and other advanced Django features, enabling them to create scalable and maintainable backend systems that seamlessly integrate with their frontend expertise."
+      }
+    ]
+  },
+  {
+    "student": "Sneha",
+    "target_skills": [
+      "python_basics",
+      "python_oop",
+      "sql_basics",
+      "db_design"
+    ],
+    "path": [
+      {
+        "step": 1,
+        "course_id": "py101",
+        "course_name": "Python Fundamentals",
+        "level": "beginner",
+        "reason": "This course is a perfect starting point for the student as it introduces the basics of Python programming, which is essential for their goal of becoming an entry-level dev. It will help them build a solid foundation in programming concepts and Python syntax."
+      },
+      {
+        "step": 2,
+        "course_id": "py201",
+        "course_name": "Intermediate Python & OOP",
+        "level": "intermediate",
+        "reason": "After mastering the basics, this course will help the student take their Python skills to the next level by introducing object-oriented programming concepts and more advanced topics, making them a stronger candidate for entry-level dev roles."
+      },
+      {
+        "step": 3,
+        "course_id": "sql101",
+        "course_name": "SQL Fundamentals",
+        "level": "beginner",
+        "reason": "With a solid grasp of Python, this course will introduce the student to the fundamentals of SQL, which is a crucial skill for any dev role, and will help them understand how to interact with databases using Python."
+      },
+      {
+        "step": 4,
+        "course_id": "sql201",
+        "course_name": "Relational Database Design",
+        "level": "intermediate",
+        "reason": "This course will further enhance the student's SQL skills by teaching them how to design and optimize relational databases, which will be beneficial for them to work with databases in their future dev role and make them a more competitive candidate."
+      }
+    ]
+  },
+  {
+    "student": "Kunal",
+    "target_skills": [
+      "llm_agents",
+      "python_basics",
+      "dsa",
+      "ml_basics"
+    ],
+    "path": [
+      {
+        "step": 1,
+        "course_id": "py201",
+        "course_name": "Intermediate Python & OOP",
+        "level": "intermediate",
+        "reason": "As an ECE graduate with basic Python knowledge, Intermediate Python & OOP is a natural next step to solidify foundations in object-oriented programming and error handling, which will be crucial for building complex AI agents. This course will help the student develop a stronger grasp of Python fundamentals."
+      },
+      {
+        "step": 2,
+        "course_id": "llm201",
+        "course_name": "Building with LLM APIs",
+        "level": "intermediate",
+        "reason": "Building with LLM APIs directly aligns with the student's goal of building and shipping a working AI agent, as it covers prompting, tool usage, and the basics of building simple agents using LLM APIs."
+      },
+      {
+        "step": 3,
+        "course_id": "sql101",
+        "course_name": "SQL Fundamentals",
+        "level": "beginner",
+        "reason": "SQL Fundamentals will provide the student with essential data management skills, including data retrieval and schema design, which are vital for storing and processing the vast amounts of data required to train and fine-tune AI models."
+      },
+      {
+        "step": 4,
+        "course_id": "ml101",
+        "course_name": "Machine Learning Foundations",
+        "level": "advanced",
+        "reason": "Machine Learning Foundations is a critical course for achieving the student's goal, as it introduces supervised learning, model evaluation, and practical workflows using scikit-learn, all of which are fundamental concepts in building and integrating AI agents with LLM APIs."
+      }
+    ]
+  }
+]
